@@ -6,6 +6,7 @@
 **Product name:** Afrifit — Track. Learn. Thrive.  
 **Private repo:** `your-food-calculator` (not public)  
 **Author:** Oghenovo Kelvin ([@punkkid0](https://github.com/punkkid0))
+**Website:** afrifitwellness.com
 
 ---
 
